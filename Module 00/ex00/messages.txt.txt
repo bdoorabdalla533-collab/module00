@@ -1,0 +1,307 @@
+MESSAGE 1
+- Tool used: ChatGPT
+
+- Original prompt: write me an email for my boss
+
+- Result: Of course! I'd be happy to help.
+
+What would you like to tell your boss in the email?
+
+For example, is it about:
+
+- Requesting a day off?
+- Asking for a salary increase?
+- Apologizing for something?
+- Giving a work update?
+- Requesting a meeting?
+- Resigning from your job?
+
+Tell me the purpose, and I'll write a professional email for you. 😊
+- Improved prompt: Manager Marek, how will the transfer of Lumi to Magrathea be carried out? What are the scheduled date and time? What do I need to prepare, and what is included?
+- Result: Here is a professional email you can send to your manager:
+
+Dear Marek,
+
+I would like to ask for some clarification regarding the planned transfer of Lumi to Magrathea.
+
+Could you please provide more details about the following:
+
+1. How will the transfer be carried out?
+2. What is the scheduled date and time?
+3. What preparations or arrangements are required from my side?
+4. What exactly is included in the transfer?
+
+I would appreciate it if you could share the details in advance so I can make the necessary preparations and ensure everything goes smoothly.
+
+Thank you for your help.
+
+Best regards,\
+[Your Name]
+
+- What made the difference: Enter the data clearly; correct the answer and make it more useful.
+
+
+
+
+
+
+
+
+MESSAGE 2
+- Tool used: ChatGPT
+
+- Original prompt: dinner idea
+
+- Result: Here are 5 easy and delicious dinner ideas! 😋
+
+[Creamy Chicken Pasta (Easy 40-Minute Dinner) - My Home Made Recipe](https://images.openai.com/static-rsc-4/Pdnou-sUZHBeqtWRgmaGhP57C5jyGxjkbTJs3MuWe0vk1L1whvwAjFzyj1O4_X63pRDEnrqtrhDdvYmVxHN4zY49HLkCDx7ToXcg3wLh5oICNTbfwtrd8x9CwfjqciNa6V2zmeI7UcBD9LR6RhjIgF7--1OpkbY-DkU3N-t4KS4?purpose=inline)
+
+**Creamy chicken pasta**
+
+Quick, creamy, and filling.
+
+[Bot Verification](https://images.openai.com/static-rsc-4/1T9KnwrzYtXrjHXcOqXWGkhbAVUgUwgvgEVi6d3r8N7qM3USBSZlout_UyMk8q5ao24NmT6OOM1FG7mGin_jqXgsslFnHbnxMok95rsLxJQEakOaYokuFqZ0M6Kn0FukzcMWewcXrv647DriJu2zPIpLuC_R3FUb-I9b1JeZY3k?purpose=inline)
+
+**Chicken shawarma wraps**
+
+With garlic sauce and pickles.
+
+[شو الطبخة - اكتشف وصفات عربية من مكوناتك](https://images.openai.com/static-rsc-4/arcZwD9d7NQuMy3lKwepqQGqSEwUroUmMj8f1Kv7v1M2MDl23DaD1LLdAopcRXn1Zqnm3s617zPeGPnIwrMhU0f1AQSwl9k7vraKinx2zTK1hpBzwfF2_vcWCbmauM__QQcbpBqzbJxv0OdvLUzQ4wln3aacMmzFxVk-Ns0p74E?purpose=inline)
+
+**Chicken and rice**
+
+A comforting family dinner.
+
+[Pizza Hot | Seaham](https://images.openai.com/static-rsc-4/32D22WZqJW_GCyojG2cU8RB0l3byfVqWEp9gxrusVr0xApIeYrdCFojUsMyar4eHxLPv4LfUmw4pOqy4Rqs25zblLh0P_9viM_tWCu42o1QIf5_rjOll_boktcgzaxzbiBAeI36M4hu_r2-au-99Sl6GtPrhrm47aGIxCbV5QXY?purpose=inline)
+
+**Homemade pizza**
+
+Easy and customizable.
+
+[Recette de salade méditerranéenne de poulet grillé - Etsy France](https://images.openai.com/static-rsc-4/osfHE1yeY0BNBLrAFIocM8we5aKFJ_mOD1zI4DiU-t_8GZ6AeyA9deB9g987hBKTmc1umIluxHhzPy5-Lwc0HO4LXkl0XpKPfmcB8ounFCe6ZQhNL2dvGHOgWVqHWTt5lalipaVslySgS3pQKRWL46xFMLsSvMOE_V4sHS1kwcA?purpose=inline)
+
+**Grilled chicken salad**
+
+Light, fresh, and healthy.
+
+**What kind of dinner are you in the mood for?**
+
+**1. Your preferred dinner**
+
+Quick and easy
+
+Healthy and light
+
+Traditional Middle Eastern
+
+Something special
+
+**2. Food preference**
+
+Anything
+
+Chicken
+
+Meat
+
+Vegetarian
+
+Find my dinner idea
+- Improved prompt: A quick-to-prepare family dinner for my household of four—including two children—delivered in two transport boxes.
+- Result: I recommend a **family chicken-and-rice dinner with crispy potatoes, salad, and garlic sauce**. It's child-friendly, easy to prepare, and can be packed neatly into two transport boxes.
+
+[Menu for BPC CHICKEN in Etobicoke, ON | Sirved](https://images.openai.com/static-rsc-4/nCELk8Trp56lOAMivZZ5r2wHG1Xz_vKp_5djfINPh1fZhvEZhG4A1BgYV9nFGB2xl24N5VxIJ8LBmYjhjvqddp3LHad0BQEbqUieaAdJCXyFL48JTiwKOs4wMzt1KBOJIp9YAoUy6A1FexYQzkHxdhd8PIeqhnzfUZQOVvhtn90?purpose=inline)
+
+[sirved.com](https://www.sirved.com/restaurant/etobicoke-ontario-canada/bpc-chicken/10966/menus?utm_source=chatgpt.com)
+
+## **Family dinner for four**
+
+Ready in 30–35 minutes
+
+**Menu**
+
+- Chicken strips or grilled chicken pieces
+- Seasoned rice
+- Crispy potato wedges
+- Cucumber and tomato salad
+- Garlic or yogurt sauce on the side
+
+## **Packing into two boxes**
+
+[Where To Order Food Trays In Manila For Less Than P1,000](https://images.openai.com/static-rsc-4/ZRvpWRvlOCwEaCaHuo4yzMqcfS6c-iKoY7CAbiQg1dnspiv0s8UgwyPbSEdV94iyvFlAwWzRsc0J95pGpaaLh1RQwS7mM7zRfavmktJjPC8la_RaHtnxS-WOcboPej_iOgNHpjUzJ4lS1ffls0D6_A5ji6IIz6lNrq1RWX1cJSE?purpose=inline)
+
+**Box 1 – Main meal**
+
+- Half the chicken
+- Half the rice
+- Half the potatoes
+
+[Master Admin](https://images.openai.com/static-rsc-4/U1MbB16DfiHQVnmsOO9WwOK3lq2SYFYy-XA7_X0UNMB22xiybddkrp2Kp2PS8cwMlB9t2hYy4ybH2DMysfOOxjCTGRzMWctkhcGDJupr04Wbd5U4moJ00ERwI217KDUdA0lAvIBD1zqHIa-Xufgw2OUZoGbPdHdUgrptYlA7JDs?purpose=inline)
+
+**Box 2 – Main meal**
+
+- Remaining chicken
+- Remaining rice
+- Remaining potatoes
+
+Pack the salad and sauces in sealed small containers inside the boxes, keeping them separate from hot food.
+
+## **Shopping list**
+
+- 600–700 g chicken
+- 2 cups rice
+- 4 medium potatoes
+- 2 tomatoes
+- 1 cucumber
+- Garlic sauce or yogurt
+- Olive oil, salt, paprika and mild seasoning
+
+**One question:** Are you preparing these two boxes at home for transport, or ordering dinner from a restaurant for delivery?
+
+
+- What made the difference:  The meal has been adjusted to better suit the number of people and their ages.
+
+
+
+
+
+
+
+
+
+MESSAGE 3
+
+- Tool used: ChatGPT
+
+- Original prompt: explain pensions
+
+- Result:  A **pension** is money you receive after you retire from working. It helps you pay for everyday expenses when you are no longer earning a regular salary.
+
+Think of it as money you save during your working years so you can have an income when you get older.
+
+## **1. How does a pension work?**
+
+For example:
+
+1. You get a job and earn a monthly salary.
+2. A portion of your salary may go toward a pension.
+3. Your employer may also contribute money.
+4. These contributions build up over time.
+5. When you retire and meet the eligibility requirements, you receive pension payments.
+
+## **2. Main types of pensions**
+
+[Personal Pension | Vanguard UK Investor](https://images.openai.com/static-rsc-4/eNSEnJaWeUEJkHytJxuJ4ekmn4rMyE_S9-DLYvzpu9D2kXx_DwsJu0XQ2qDjNMYvmRxYcV6CKPAJOLPfQ0C01oeRxYNbez1oPVFeRL3099G6TzBxeB22KzokQW_lTcArzE5F9ftzXM8fvyB62E8TJiiIuFzI973RbqzuqGsYvH4?purpose=inline)
+
+**State pension**
+
+A pension provided by the government, usually through a national social security system.
+
+[6 Questions to ask your Employer about your Retirement](https://images.openai.com/static-rsc-4/3gbvrBjLwZpC1XT-9j8ia3WyHyN71Ppc89HG5etJFIFzLwvCz98EaNg1ogktTs0PjJ0tGYMsy2S-JHMLyuZ0lNdlDJTGHvs3zM3P7_HCv3sFwk2O7k89Qwi9gJI7mtABYyUedsTxv-8z7PDqbjv_nfl2YebiK5h6un0vE573zcw?purpose=inline)
+
+**Workplace pension**
+
+A retirement plan arranged through your employer. Both you and your employer may contribute.
+
+[Retirement Plan on Notebook](https://images.openai.com/static-rsc-4/eb-AYbGxoVSWDlaxYsApiM61tMDtVFrOB7v7-KV9ap4QKJn4BBmh4Oo9SrGvjxyy_kdVdDAJbLHMr8AsD51OIiZA5J7emj96H0LgXyOJcxxbwbEwzO8ILhcnqvn48RoI1qHi80u4b7QcrtAc8L_HVlYxZwA0reVeS3xJBSoriUi-0uZBMkMqbTlKPKO2TmhT?purpose=inline)
+
+**Private pension**
+
+A retirement savings plan you arrange yourself through a bank, insurance company, or investment provider.
+
+## **3. Simple example**
+
+Imagine you earn 1,000 per month.
+
+- You contribute 50 per month.
+- Your employer contributes 50 per month.
+- Total pension contributions: 100 per month.
+- Over 20 years, that's 24,000 in contributions, before any investment growth or other adjustments.
+
+## **4. Why are pensions important?**
+
+- Provide income after retirement.
+- Help you maintain your lifestyle.
+- Reduce financial dependence on family.
+- Provide financial security in old age.
+- Some pension schemes also provide benefits to eligible family members.
+
+## **5. Pensions in Jordan**
+
+If you work in Jordan, the Social Security Corporation (SSC) manages the country's social security system. It provides retirement and other social insurance benefits, subject to eligibility and contribution rules.
+
+Official website: [Jordan Social Security Corporation](https://www.ssc.gov.jo/?utm_source=chatgpt.com).
+
+## **Let me explain the part you need most.**
+
+**What would you like to understand?**
+
+How much pension will I receive?
+
+At what age can I retire?
+
+How much is deducted from my salary?
+
+What happens if I change jobs?
+
+What happens if I leave the country?
+
+**Which country's pension system?**
+
+Jordan
+
+United Kingdom
+
+United States
+
+Another country
+
+Explain this to me
+
+- Improved prompt:  How can I explain to my 15-year-old child why their grandmother doesn’t work?
+
+- Result:  At 15, your child is old enough to understand that people have different stages of life and different responsibilities. I would explain it honestly, calmly, and without making your grandmother feel that she needs to justify herself.
+
+### **A simple way to explain it**
+
+You could say:
+
+"Grandma doesn't work anymore because she is at a different stage of life. When people get older, many of them stop working and retire. They may have worked for many years, and now they have the opportunity to rest and enjoy their lives.
+
+Some people receive a pension or retirement income that helps them pay for their needs. Not everyone needs to work throughout their entire life.
+
+Working is important, but it isn't what defines a person's value. Grandma is still important, contributes to our family in many ways, and deserves our love and respect."
+
+### **If your child asks, "But where does Grandma get her money?"**
+
+You can explain:
+
+"She may receive retirement money from the years she worked and contributed to a pension system. This is money people can receive when they reach retirement age and meet the requirements."
+
+Only use that explanation if it applies to her situation.
+
+### **Three important messages for a 15-year-old**
+
+1. **Retirement is normal:** People don't have to work forever.
+2. **Everyone has a different situation:** Some people work, some retire, and others cannot work for various reasons.
+3. **Respect matters:** We shouldn't judge someone's contribution to society by whether they have a job.
+
+### **One thing I'd recommend**
+
+Avoid saying, "Grandma is too old to work." That can make aging sound negative.
+
+Instead, explain that she has reached a different stage in her life.
+
+**One question that would help me give you the right words:**
+
+Does your grandmother:
+
+- A. Receive a retirement pension?
+- B. Never worked outside the home?
+- C. Depend financially on family members?
+- D. Not work because of age or health reasons?
+
+The explanation should be slightly different depending on her circumstances. ❤️
+
+- What made the difference:  When I asked for a general explanation, it turned out to be quite long; however, once I mentioned that it was for a young child, the subject matter was simplified and made more appropriate.
+
